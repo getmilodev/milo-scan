@@ -1,0 +1,17 @@
+{
+  "name": "milo-scan",
+  "version": "1.0.0",
+  "description": "Free OpenClaw security scanner - audit your gateway.yaml config in seconds",
+  "main": "index.js",
+  "bin": {
+    "milo-scan": "./index.js"
+  },
+  "keywords": ["openclaw", "security", "scanner", "audit", "gateway", "hardening"],
+  "author": "Milo Security <milo@getmilo.dev>",
+  "license": "MIT",
+  "homepage": "https://getmilo.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/getmilodev/milo-scan"
+  }
+}
